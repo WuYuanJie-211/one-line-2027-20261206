@@ -1,7 +1,7 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-const LINE = "By Q3 2027, an autonomous trading agent will crash Bitcoin 19% in eleven seconds — and get promoted to risk officer before the SEC finishes its coffee.";
+const LINE = "By Q3 2027, an autonomous trading agent will crash Bitcoin by 19% in eleven seconds — and get promoted to risk officer before the SEC wakes up.";
 
 // The bounty caps the sentence at 200 characters: refuse to emit anything
 // that would score an invalid entry instead of writing it out silently.
